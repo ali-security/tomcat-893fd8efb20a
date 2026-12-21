@@ -212,6 +212,8 @@ public class Connector extends LifecycleMBeanBase  {
 
     private int maxPartCount = 50;
 
+    private int maxPartHeaderSize = 512;
+
     /**
      * Maximum size of a POST which will be automatically parsed by the
      * container. 2MB by default.
@@ -476,6 +478,16 @@ public class Connector extends LifecycleMBeanBase  {
 
     public void setMaxPartCount(int maxPartCount) {
         this.maxPartCount = maxPartCount;
+    }
+
+
+    public int getMaxPartHeaderSize() {
+        return maxPartHeaderSize;
+    }
+
+
+    public void setMaxPartHeaderSize(int maxPartHeaderSize) {
+        this.maxPartHeaderSize = maxPartHeaderSize;
     }
 
 
